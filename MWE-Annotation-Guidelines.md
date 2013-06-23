@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Original task instructions
 
 Can be incorporated as an intro:
