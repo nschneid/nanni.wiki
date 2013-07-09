@@ -1,4 +1,3 @@
-
 ## Original task instructions
 
 Can be incorporated as an intro:
@@ -397,7 +396,7 @@ Join: *close_to*, *close_by(_to)* *far_from*, *far_away(_from)*
 
 * trying_to_say (with implication of dishonesty or manipulativeness)
 * went_out_of_   their  _way (went to extra effort)
-* go_on_and_on [= talk endlessly] (cf. go_on by itself meaning ‘continue’)
+* go_on_and_on [= talk endlessly] <span>(cf. go_on by itself meaning ‘continue’)</span>
 * went_so_far_as_to_say: include ‘say’ because it has a connotation of negativity (beyond ‘went_so_far_as_to (do something)’)
 * have_a_gift_for [= possess talent]
 * love_ Boston _to_death
