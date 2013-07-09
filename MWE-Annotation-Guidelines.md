@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 ## Original task instructions
 
@@ -276,7 +275,7 @@ But if it is a special construction, the *to* should be joined:
 
 * in_order_to VP
 * ready_to_rumble
-* special modal/tense constructions: ought_to, have_to, going_to (but  want to, need to)
+* special modal/tense constructions: ought_to, have_to (obligation or necessity), going_to (but want to, need to)
 
 ### negative polarity items
 
