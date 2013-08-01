@@ -62,6 +62,10 @@ If different pronouns can be used in a slot, do not join the pronoun. But if the
 
 While many idioms/MWEs are figurative, not all figurative language is used in a lexically specific way. For example, “my Sicilian family” referring to a pizza community may be nonliteral, but is not an MWE.
 
+## Foreign languages
+
+We do not annotate foreign sentences, but foreign names within an English sentence are MWEs.
+
 ## Collocations vs. “strong” MWEs
 
 A **collocation** is a pairing between two or more words that is unexpectedly frequent, but not syntactically or semantically unusual.
