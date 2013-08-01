@@ -285,6 +285,7 @@ If a verb, adjective, or noun typically takes an infinitival complement, and the
 But if it is a special construction, the *to* should be joined:
 
 * in_order_to VP
+* at_liberty_to VP
 * ready_to_rumble
 * special modal/tense constructions: ought_to, have_to (obligation or necessity), going_to (but want to, need to)
 
@@ -302,6 +303,7 @@ These include the so-called **determiner-less PPs** (in_town vs. in the town).
 * out_of_site
 * on_staff
 * at_all
+* at_liberty_to
 * for_sure
 * mediocre at_best
 * to_boot
