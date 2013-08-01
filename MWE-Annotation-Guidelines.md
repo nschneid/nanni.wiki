@@ -218,6 +218,14 @@ Do not attach the modifier if it has an ordinary meaning, e.g. *go clear through
 * as_well, as_well_as
 * in_addition_to
 
+### complex subordinators
+
+From Quirk et al. 1972:
+
+* but_that, in_that, in_order_that, insofar_that, in_the_event_that, save_that, so_that, such_that, except_that, for_all_that, now_that
+* as_{far,long,soon}_as, inasmuch_as, insofar_as, as_if, as_though, in_case
+* Do NOT mark the participial ones: assuming, considering, excepting, … that
+
 ### discourse connectives
 
 * to_start_off_with
