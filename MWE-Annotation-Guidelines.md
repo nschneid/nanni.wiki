@@ -159,6 +159,10 @@ This is a special use of the preposition ‘on’, but it is does not generally 
 * hang_up~on s.o. [collocation]
 * (‘step on s.o.’ is different: here it is the semantics of ‘step on’ that could convey negativity in certain contexts, not ‘on’ by itself)
 
+### *age*
+
+* (appropriate) for_ {one's, a certain, ...} _age (of child)
+
 ### age construction: TEMPORAL.QUANTITY *old*
 
 3 years_old, month_old project. (Note that *ago* should NOT be joined because it is always postpositional.)
@@ -288,6 +292,10 @@ But if it is a special construction, the *to* should be joined:
 * at_liberty_to VP
 * ready_to_rumble
 * special modal/tense constructions: ought_to, have_to (obligation or necessity), going_to (but want to, need to)
+
+### *long* + TIME.PERIOD
+
+* a long~{day, week, year} (long in the sense of bad/difficult; cannot be referring to an actual duration because the noun is a time unit with precise duration)
 
 ### negative polarity items
 
