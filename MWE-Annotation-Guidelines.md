@@ -215,12 +215,15 @@ Do not attach the modifier if it has an ordinary meaning, e.g. *go clear through
 * this place is a hidden~gem
 * strike_one/two/three (unusual syntax!)
 
-### complex prepositions: P+P
+### complex prepositions
+
+Cf. Quirk pp. 669–670
 
 * out_of, in_between, in_front_of, next_to
 * along_with
 * as_well, as_well_as
-* in_addition_to
+* in_addition_to, in_light_of, on_account_of
+* due_to, owing_to, because_of
 
 ### complex subordinators
 
