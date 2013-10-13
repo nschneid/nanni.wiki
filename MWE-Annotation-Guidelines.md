@@ -354,7 +354,7 @@ Sometimes these participate in verb-noun constructions:
 * take_care_of
 * trust_with
 * listen_to, pay_attention_to
-* compare_ X _to Y, X compared_to Y
+* `compare_ X _to Y`, `X compared_to Y`
 * been_to LOCATION/doctor etc.
 * trip_over, trip_on
 * (do_)damage_to the furniture
