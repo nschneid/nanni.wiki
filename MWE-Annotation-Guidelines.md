@@ -265,7 +265,7 @@ We do not mark ordinary *there be* existentials as multiwords.
 
 ### *get* + ["accomplishment"](https://en.wikipedia.org/wiki/Zeno_Vendler#Influence) V
 
-get_upgraded, get_ cat _neutered, get_ a bill _passed
+`get_upgraded`, `get_ cat _neutered`, `get_ a bill _passed`
 
 ### *get* + destination
 
