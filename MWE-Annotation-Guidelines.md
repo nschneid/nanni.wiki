@@ -20,11 +20,11 @@ Weak links can join strongly-linked expressions, such as fast_food + chain:
 
 Where an expression is interrupted by other tokens, use trailing and leading joiners:
 
-* Do n't give`_`  Jon such `_`a_hard_time !
+* Do n't give`_`  Jon such `_`a`_`hard`_`time !
 
 This even works when contiguous expression can fall within the gap:
 
-* Do n't give`_`  Jonathan_Q._Arbuckle such `_`a_hard_time !
+* Do n't give`_`  Jonathan`_`Q.`_`Arbuckle such `_`a`_`hard`_`time !
 
 On rare occasion it may be necessary to use multiple gappy expressions, in which case indexing notation is available: `a|1 b|2 c|1$3 d|2 e$3` implies two strong expressions—a_c and b_d—and one weak expression, a_c~e. An example: `put_ whole$1 _heart_in$1` (amounts to: put_heart_in~whole). Also: `make_a_ big$1 _to_do$1`
 
@@ -32,31 +32,31 @@ On rare occasion it may be necessary to use multiple gappy expressions, in which
 
 Don't correct spelling mistakes in general, but interpret misspelled words according to their intended meaning. (E.g., if *put it* is clearly a typo of the particle verb *put in*, mark put_in.)
 
-Do add _ if two separate tokens should really be one word. Include intermediate hyphens as part of an MWE:
+Do add `_` if two separate tokens should really be one word. Include intermediate hyphens as part of an MWE:
 
 anti - oil wells
 
 or
 
-anti - oil_wells
+anti - oil`_`wells
 
 or
 
-anti_-_oil_wells
+anti`_`-`_`oil`_`wells
 
 NOT
 
-anti_- oil_wells
+anti`_`- oil`_`wells
 
 or
 
-anti -_oil_wells
+anti -`_`oil`_`wells
 
 If there’s a nonstandard variant of a term (more than just a misspelling), don’t join: craft_beer BUT handcraft beer
 
 In general, don’t worry about the **inflection** of the word: come_in, came_in, have been coming_in all map to the same MWE lemma; likewise for grocery_store, grocery_stores.
 
-If different pronouns can be used in a slot, do not join the pronoun. But if the slot requires a possessive, do join the possessive clitic if present: take_ her _time, take_ one _’s_time
+If different pronouns can be used in a slot, do not join the pronoun. But if the slot requires a possessive, do join the possessive clitic if present: take`_` her `_`time, take`_` one `_`’s`_`time
 
 ## Figurative language
 
@@ -116,13 +116,13 @@ threw~birthday_party
 
 ## Syntactically perverted expressions
 
-Don’t worry if the parts of an expression are noncanonically ordered: gave_estimates, give_ an _estimate, the estimate_ that was _given
+Don’t worry if the parts of an expression are noncanonically ordered: gave`_`estimates, give`_` an `_`estimate, the estimate`_` that was `_`given
 
 If one of the lexicalized parts is repeated due to coordination, attach the instance closest to the other lexicalized part: talked_to Bob and to Jill; North and South_America
 
 ## Special kinds of expressions
 
-* DO join Dr., Mr., etc. and other titles to a **personal name**: Dr._Lori_Levin, Henry_,_Prince_of_Wales, Captain_Jack_Sparrow
+* DO join Dr., Mr., etc. and other titles to a **personal name**: `Dr._Lori_Levin`, `Henry_,_Prince_of_Wales`, `Captain_Jack_Sparrow`
 * DO join Ave., Rd., St., etc. in **street names**: Forbes_Ave.
 * DO join **city-state-region** expressions: Bellevue~,~WA or Bellevue~WA (include the comma if there is one). Likewise: Ohiopyle_State_Park~,~Pennsylvania; Miami_University~,~Miami~,~Ohio; Amsterdam~,~The_Netherlands
 * DON’T join normal **dates/times** together (but: Fourth_of_July for the holiday)
@@ -230,7 +230,7 @@ Cf. Quirk pp. 669–670
 From Quirk et al. 1972:
 
 * but_that, in_that, in_order_that, insofar_that, in_the_event_that, save_that, so_that, such_that, except_that, for_all_that, now_that
-* as_{far,long,soon}_as, inasmuch_as, insofar_as, as_if, as_though, in_case
+* `as_{far,long,soon}_as`, inasmuch_as, insofar_as, as_if, as_though, in_case
 * Do NOT mark the participial ones: assuming, considering, excepting, … that
 
 ### discourse connectives
@@ -247,9 +247,9 @@ Though as a postmodifier it is a bit odd syntactically (<i>anything else</i>, <i
 
 ### exhortative, emotive, expletive, and proverb idioms
 
-* do_  X  _a_favor_and  Y<br/>
-do_  X  _a_favor_,  Y<br/>
-vs. plain do_favor
+* `do_  X  _a_favor_and  Y`  
+`do_  X  _a_favor_,  Y`  
+vs. plain `do_favor`
 * you_get_what_you_pay_for (NOT: ‘you get what you purchase’)
 * get_  the_hell  _out
 * why in_the_hell [can be any WH word]
@@ -386,13 +386,13 @@ Join: *close_to*, *close_by(_to)* *far_from*, *far_away(_from)*
 * stay~away = keep_away
 * run_out [get used up] vs. run out_of the filter [leak]
 * *back*
-* Generally do not include literal uses: go back [motion], came/headed back [returned to a location]
-* money_back, cash_back [change of medium: overpaying with credit card so as to receive the difference in cash]
-* s.o.’s money_back, CONDITION or_your_money_back [refund]
-* pay_ s.o. _back, get money back [returning a loan; *get money back* is possible but not really idiomatic with this meaning]
-* brought back [taking a car to the shop again for further repairs] vs. brought_back [returning a purchase for a refund]
-* turned_back [turned around to travel back]
-* get_back_to s.o. [return to communicate information to s.o.]
+  - Generally do not include literal uses: go back [motion], came/headed back [returned to a location]
+  - money_back, cash_back [change of medium: overpaying with credit card so as to receive the difference in cash]
+  - s.o.’s money_back, CONDITION or_your_money_back [refund]
+  - pay_ s.o. _back, get money back [returning a loan; *get money back* is possible but not really idiomatic with this meaning]
+  - brought back [taking a car to the shop again for further repairs] vs. brought_back [returning a purchase for a refund]
+  - turned_back [turned around to travel back]
+  - get_back_to s.o. [return to communicate information to s.o.]
 
 #### particle verbs: V+P+Vobj, V+Vobj+P
 
@@ -425,11 +425,11 @@ Join: *close_to*, *close_by(_to)* *far_from*, *far_away(_from)*
 * go_on_and_on [= talk endlessly] <span>(cf. go_on by itself meaning ‘continue’)</span>
 * went_so_far_as_to_say: include ‘say’ because it has a connotation of negativity (beyond ‘went_so_far_as_to (do something)’)
 * have_a_gift_for [= possess talent]
-* love_ Boston _to_death
+* `love_ Boston _to_death`
 * go_to_the_bathroom [use the potty]
-* give_ X _a_try [test it out]
+* `give_ X _a_try` [test it out]
 * dropped_the_issue, drop_the_subject, drop_it !
-* say/tell/lie_ (s.t.) to_ s.o. _’s_face
+* `say/tell/lie_ (s.t.) to_ s.o. _’s_face`
 * made_to_order
 * took~forever
 
@@ -450,7 +450,7 @@ Some useful properties:
 
 2. One indication of lightness is when the noun cannot felicitously be omitted in a question (She made a decision. / #What did she make?; She had an operation. / ?#What did she have?; They perform surgery on newborns. / #What do they perform on newborns?)
 
-3. Support verb constructions can often be paraphrased with a semantically “heavy” verb, which may be derivationally related to the noun: make_ a _decision = decide, give_ an _interview = be interviewed, undergo_ an _operation = be operated_ on. (The noun *surgery* has no verb in English, but we could imagine “surgure” as a word! In other cases it would be not unreasonable to incorporate the noun into a verb: take_ a _test = test-take.)
+3. Support verb constructions can often be paraphrased with a semantically “heavy” verb, which may be derivationally related to the noun: `make_ a _decision` = decide, `give_ an _interview` = be interviewed, `undergo_ an _operation` = be operated_on. (The noun *surgery* has no verb in English, but we could imagine “surgure” as a word! In other cases it would be not unreasonable to incorporate the noun into a verb: `take_ a _test` = test-take.)
 
 4. Caution is required: some expressions are not support verbs, though they appear to be at first blush:
     * get a donation: *donation* refers to the money donated, not the act of donating. (What did she get in the mail? A donation.)
@@ -478,7 +478,7 @@ Some verb-object combinations are idiomatic, though they do not qualify as suppo
 * *take...time*: There are several related idioms involving use of one’s time for some purpose. Include ‘the’ for the “extra effort” sense: take_the_time to help. Include a preposition for took_time_out_of (sacrifice), took_time_out/off (scheduled vacation).
 * waste/spend/save/have~time/money
     * CHANGE: was waste_time
-* give_ an _estimate, give_ a _quote on something [typically includes the process of estimation as well as offering that estimate to the customer]
+* `give_ an _estimate`, `give_ a _quote on something` [typically includes the process of estimation as well as offering that estimate to the customer]
 
 ### *well* V-ed
 
