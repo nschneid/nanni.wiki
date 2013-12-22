@@ -455,6 +455,7 @@ Some useful properties:
 4. Caution is required: some expressions are not support verbs, though they appear to be at first blush:
     * get a donation: *donation* refers to the money donated, not the act of donating. (What did she get in the mail? A donation.)
     * have a barbecue: here *have* has the sense of *hold* (an organized event). (What did she have at her house? A barbecue.)
+    * have a disease/an illness
     * witnessed an operation: the verb and the noun refer to distinct events.
 
 5. NOTE: We exclude the copula from our definition of support, though on rare occasions an idiom lexicalizes a copula: be_the_case.
