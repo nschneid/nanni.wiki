@@ -1,5 +1,5 @@
-This document describes an annotation scheme for multiword expressions (MWEs) in English sentences.
-A conference paper describing the scheme and a dataset created with it are available at 
+This document gives a detailed description of a linguistic annotation scheme for multiword expressions (MWEs) in English sentences.
+A conference paper summarizing the scheme and a dataset created with it are available at 
 http://www.ark.cs.cmu.edu/LexSem/.
 
 ## Markup
