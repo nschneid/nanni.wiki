@@ -1,12 +1,6 @@
-## Original task instructions
-
-Can be incorporated as an intro:
-
-* [https://www.ark.cs.cmu.edu/nschneid/mwe/mwe_ann_instructions1b.md](https://www.ark.cs.cmu.edu/nschneid/mwe/mwe_ann_instructions1b.md)
-
-## Meeting Notes
-
-* see Google doc
+This document describes an annotation scheme for multiword expressions (MWEs) in English sentences.
+A conference paper describing the scheme and a dataset created with it are available at 
+http://www.ark.cs.cmu.edu/LexSem/.
 
 ## Markup
 
