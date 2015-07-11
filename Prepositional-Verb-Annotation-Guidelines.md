@@ -39,3 +39,18 @@ Collocated Prepositions
 -----------------------
 
 Collocation criterion: If this verb has a particular core role filled with an overt argument, it must be marked with a particular preposition. ('look for', 'look at')"
+
+### with/together alternation
+
+Interestingly, there are some idiomatic combinations that license either of the patterns:
+
+  * NP<sub>1</sub> V [with NP<sub>2</sub>]
+  * NP<sub>1</sub> and NP<sub>2</sub> [V together]
+
+We are aware of:
+
+  * _go with_/_go together_ 'be compatible': Do the tie go with the jacket? ↔ Do the tie and jacket go together?
+  * _work with_/_work together_ 'be in a working relationship with' sometimes are in alternation: I'm working with a new client on this project. ↔ A new client and I are working together on this project.
+    - However: I work with a great advisor ↮ A great advisor and I work together
+
+Idiomatic _come with_ 'be sold/provided including'—_Does this meal come with a salad?_—does *not* seem to license a _together_ paraphrase; there is a semantic asymmetry between the two entities that prevents this.
