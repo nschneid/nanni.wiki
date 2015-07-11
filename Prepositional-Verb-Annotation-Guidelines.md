@@ -40,7 +40,7 @@ Collocated Prepositions
 
 Collocation criterion: If this verb has a particular core role filled with an overt argument, it must be marked with a particular preposition. ('look for', 'look at')"
 
-### with/together alternation
+### Co-participant _with_ alternations
 
 Interestingly, there are some idiomatic combinations that license either of the patterns:
 
