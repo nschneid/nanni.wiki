@@ -23,14 +23,14 @@ The criterion for strong verb+preposition MWEs is that the preposition cannot be
 
 For example, _come across_ fails this test:
 
-> — I came across a nice restaurant downtown.
+> — I came across a nice restaurant downtown.  
 > — #When did you come?
 
 Here the answer happens to be syntactically well-formed, but only because there is another sense of _come_. Thus, we say that _across_ is integral to the meaning, and therefore, _come across_ is a prepositional verb.
 
 A combination can pass the test if the preposition applies productively to add meaning, even if this part of the meaning is not paraphrased or left implicit in the question:
 
-> — I used to go to a school across town.
+> — I used to go to a school across town.  
 > — Why did you go there?
 
 
