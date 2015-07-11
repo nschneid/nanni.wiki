@@ -35,18 +35,36 @@ A combination can pass the test if the preposition applies productively to add m
 
 We deem the following to be integral:
 
+  - attend to
+  - avail oneself of
+  - belong to
   - call for 'demand'
+  - come from 'be born at'
+  - come with 'characteristically include'
+  - consist of
   - count on
   - deal in (wares)
     * [deal drugs — separate sense]
+  - deal with (counterpart or problem)
+  - end up with
   - fall for (hoax)
   - fend for oneself
+  - get away with 'get by with'
+  - keep from
   - know s.o. for s.t.
   - make up for 'compensate for; balance out'
+  - put up with
+  - refer to (source/resource)
   - (software) run on (platform) — stative
     * [run (software) on platform — separate sense]
+  - speak to
   - specialize in
   - stand for
+  - stick with
+  - take care of
+  - talk down to
+  - tend to
+  - think of 'come up with'
   - turn to 'become'
 
 Not integral—preposition can be omitted, though there may be a register difference (omitting it sounds highly colloquial):
@@ -56,22 +74,50 @@ Not integral—preposition can be omitted, though there may be a register differ
 
 Not integral (possibly collocated):
 
+  - argue with
   - ask for 'request'
+  - ask to
+  - beware of
+  - bother with
+  - buy from
+  - care about
+  - catch up with
+  - check back with
   - check for 'examine for'
   - check on
+  - come away from
   - comment on
   - compliment on
+  - cope with
+  - disagree with
   - enroll in
+  - feel (way) about
   - go to 'attend school'
+  - introduce to
+  - listen to
+  - look at
   - look for 'search for'
   - made for 'designed to facilitate' — stative
+  - meet with 'have a meeting with'
   - nibble on
   - pay for
   - perform (work) on
   - plan on
+  - present s.o. with
+  - recommend to s.o.
+  - reek of
+  - save from
+  - speak with
+  - suck at (activity)
+  - take time off of
+  - talk to
+  - talk with
   - treat s.o. to s.t.
   - wait for
   - work for (employer)
+  - work on
+  - work with
+  - yell at
 
 Collocated Prepositions
 -----------------------
