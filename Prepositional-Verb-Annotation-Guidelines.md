@@ -134,6 +134,7 @@ Interestingly, there are some idiomatic combinations that license either of the 
 We are aware of:
 
   * _go with_/_go together_ 'be compatible': Does the tie go with the jacket? ↔ Do the tie and jacket go together?
+    - Because of this alternation, we conclude that there is a sense of _go_ that means 'match'. (WordNet [agrees](http://www.golovchenko.org/cgi-bin/wnsearch?q=go#24v).)
   * _work with_/_work together_ 'be in a working relationship with' sometimes are in alternation: I'm working with a new client on this project. ↔ A new client and I are working together on this project.
     - However: I work with a faculty advisor ↮ A faculty advisor and I work together
 
