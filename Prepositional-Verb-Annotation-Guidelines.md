@@ -55,7 +55,7 @@ We deem the following to be integral:
   - make up for 'compensate for; balance out'
   - put up with
   - refer to (resource)
-    * [refer s.o. to 'give a professional reference' - separate sense]
+    * [refer s.o. to 'give a recommendation or professional reference' - separate sense; destination/recipient PP optional with a direct object, similar to 'send']
   - (software) run on (platform) — stative
     * [run (software) on platform — separate sense]
   - specialize in
@@ -106,7 +106,7 @@ Not integral (possibly collocated):
   - present s.o. with
   - recommend to s.o.
   - reek of
-  - refer s.o. to 'give a professional reference'
+  - refer s.o. to 'give a recommendation or professional reference' [see above for other sense]
   - save from
   - speak to
   - speak with
