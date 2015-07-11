@@ -54,7 +54,8 @@ We deem the following to be integral:
   - know s.o. for s.t.
   - make up for 'compensate for; balance out'
   - put up with
-  - refer to (source/resource)
+  - refer to (resource)
+    * [refer s.o. to 'give a professional reference' - separate sense]
   - (software) run on (platform) — stative
     * [run (software) on platform — separate sense]
   - speak to
@@ -106,6 +107,7 @@ Not integral (possibly collocated):
   - present s.o. with
   - recommend to s.o.
   - reek of
+  - refer s.o. to 'give a professional reference'
   - save from
   - speak with
   - suck at (activity)
