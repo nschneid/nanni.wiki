@@ -49,9 +49,9 @@ Interestingly, there are some idiomatic combinations that license either of the 
 
 We are aware of:
 
-  * _go with_/_go together_ 'be compatible': Do the tie go with the jacket? ↔ Do the tie and jacket go together?
+  * _go with_/_go together_ 'be compatible': Does the tie go with the jacket? ↔ Do the tie and jacket go together?
   * _work with_/_work together_ 'be in a working relationship with' sometimes are in alternation: I'm working with a new client on this project. ↔ A new client and I are working together on this project.
-    - However: I work with a great advisor ↮ A great advisor and I work together
+    - However: I work with a faculty advisor ↮ A faculty advisor and I work together
 
 Idiomatic _come with_ 'be sold/provided including'—_Does this meal come with a salad?_—does *not* seem to license a _together_ paraphrase; there is a semantic asymmetry between the two entities that prevents this.
 
