@@ -58,7 +58,6 @@ We deem the following to be integral:
     * [refer s.o. to 'give a professional reference' - separate sense]
   - (software) run on (platform) — stative
     * [run (software) on platform — separate sense]
-  - speak to
   - specialize in
   - stand for
   - stick with
@@ -109,6 +108,7 @@ Not integral (possibly collocated):
   - reek of
   - refer s.o. to 'give a professional reference'
   - save from
+  - speak to
   - speak with
   - suck at (activity)
   - take time off of
