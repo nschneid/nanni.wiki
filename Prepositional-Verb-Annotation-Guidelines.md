@@ -33,7 +33,45 @@ A combination can pass the test if the preposition applies productively to add m
 > — I used to go to a school across town.  
 > — Why did you go there?
 
+We deem the following to be integral:
 
+  - call for 'demand'
+  - count on
+  - deal in (wares)
+    * [deal drugs — separate sense]
+  - fall for (hoax)
+  - fend for oneself
+  - know s.o. for s.t.
+  - make up for 'compensate for; balance out'
+  - (software) run on (platform) — stative
+    * [run (software) on platform — separate sense]
+  - specialize in
+  - stand for
+  - turn to 'become'
+
+Not integral—preposition can be omitted, though there may be a register difference (omitting it sounds highly colloquial):
+
+  - settle for
+  - watch out for
+
+Not integral (possibly collocated):
+
+  - ask for 'request'
+  - check for 'examine for'
+  - check on
+  - comment on
+  - compliment on
+  - enroll in
+  - go to 'attend school'
+  - look for 'search for'
+  - made for 'designed to facilitate' — stative
+  - nibble on
+  - pay for
+  - perform (work) on
+  - plan on
+  - treat s.o. to s.t.
+  - wait for
+  - work for (employer)
 
 Collocated Prepositions
 -----------------------
