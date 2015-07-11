@@ -54,3 +54,5 @@ We are aware of:
     - However: I work with a great advisor ↮ A great advisor and I work together
 
 Idiomatic _come with_ 'be sold/provided including'—_Does this meal come with a salad?_—does *not* seem to license a _together_ paraphrase; there is a semantic asymmetry between the two entities that prevents this.
+
+Some verbs involving two agents allow a collective subject vs. agent and _with_ co-agent alternation: I met with Joe to discuss the project ↔ Joe and I met to discuss the project. Adding _together_ would be weird as _meet_ ('engage in a meeting') already requires two agents.
