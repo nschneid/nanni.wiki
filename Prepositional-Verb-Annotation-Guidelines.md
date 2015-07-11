@@ -12,4 +12,30 @@ Prepositional verbs are limited to cases where syntactically, the preposition ta
   - Intransitive combinations like _He **woke up**._
   - Combinations in the verb-particle construction. These participate in an alternation where the particle may follow the verb, or its direct object: _He **woke up** all the sleeping children._ ↔ _He **woke** all the sleeping children **up**._ The particle is said to be intransitive, though the verb is transitive.
 
-We reviewed most of the verb+transitive preposition combinations previously annotated as MWEs in the [STREUSLE](http://www.ark.cs.cmu.edu/LexSem/) corpus. We observed that many of the prepositions have a natural [Preposition Supersense](http://tiny.cc/prepwiki) that would be eclipsed if it is treated an an integral part of the verb semantics. Thus, we decided to limit the "strong" MWE analyses to cases with the tightest possible relationship between the verb and the preposition. Remaining cases could be analyzed as (possibly productive/not fully opaque) collocations, a.k.a. "weak" MWEs.
+We reviewed most of the verb+transitive preposition combinations previously annotated as MWEs in the [STREUSLE](http://www.ark.cs.cmu.edu/LexSem/) corpus. We observed that many of the prepositions have a natural [preposition supersense](http://tiny.cc/prepwiki) that would be eclipsed if it is treated an an integral part of the verb semantics. Thus, we decided to limit the "strong" MWE analyses to cases with the tightest possible relationship between the verb and the preposition. Remaining cases could be analyzed as (possibly productive/not fully opaque) collocations, a.k.a. "weak" MWEs.
+
+Integral Prepositions
+---------------------
+
+The criterion for strong verb+preposition MWEs is that the preposition cannot be omitted without markedly altering the meaning of the verb. We say that such a preposition is "integral" to the verbal semantics. To assess this for a particular combination, we apply the following test:
+
+> In response to a declarative sentence with the verb+preposition combination, is there a natural way to query the circumstances of the verbal event using the verb, but not the preposition?
+
+For example, _come across_ fails this test:
+
+> — I came across a nice restaurant downtown.
+> — #When did you come?
+
+Here the answer happens to be syntactically well-formed, but only because there is another sense of _come_. Thus, we say that _across_ is integral to the meaning, and therefore, _come across_ is a prepositional verb.
+
+A combination can pass the test if the preposition applies productively to add meaning, even if this part of the meaning is not paraphrased or left implicit in the question:
+
+> — I used to go to a school across town.
+> — Why did you go there?
+
+
+
+Collocated Prepositions
+-----------------------
+
+Collocation criterion: If this verb has a particular core role filled with an overt argument, it must be marked with a particular preposition. ('look for', 'look at')"
