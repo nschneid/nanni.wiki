@@ -128,7 +128,7 @@ Not integral (possibly collocated):
 [Tseng](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.70.4995&rep=rep1&type=pdf) (2000, pp. 54–60) discusses three question test formulations: one from Rauh (1993), one from Quirk (1985), and an adaptation of Quirk's, which according to Tseng comes closest to separating prototypically "lexical" ("Type A") from "functional" ("Type B") prepositions. The test is stated as follows (p. 57):
 
 > [functional]: (i) questions with _who_, _what_ possible, and  
-  (ii) all question forms must retain preposition
+>  (ii) all question forms must retain preposition  
 > [lexical]: all other constructions
 
 It should be clear that our test for "integral" prepositions is very similar, but modifies condition (i) to ask about circumstantials rather than core participants (_who_/_what_). The essence, in our view, is in condition (ii): that questions must retain the preposition along with the verb. 
@@ -147,7 +147,7 @@ Our resulting category of "integral" prepositions may not exactly match Tseng's 
   - _settle for_: I'll never settle (for anything less than I deserve). (Colloquial to omit the PP.)
   - _deal with_: Sometimes you just have to deal (= make do with an unpleasant situation). We consider this a marginal slang usage, and keep _deal with_ in the integral category.
 
-Though we treat the prepositions in _plan on_, _come in_, and _settle for_ as nonintegral, they are presumably *collocated* (see next section).
+  Though we treat the prepositions in _plan on_, _come in_, and _settle for_ as nonintegral, they are presumably *collocated* (see next section).
 
 2. The circumstance test is problematic for stative verbs. E.g.: 
   - _This product **made for** indoor use_ does not necessarily refer to a creation event; it can be construed as saying the product is _intended_ for indoor use. _Why/How was the product made?_ seems to alter the meaning of the verb.
