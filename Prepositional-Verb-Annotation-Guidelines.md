@@ -121,6 +121,38 @@ Not integral (possibly collocated):
   - work with
   - yell at
 
+### Remarks on the circumstance-question test for integral prepositions
+
+#### Relationship to question tests in the literature
+
+[Tseng](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.70.4995&rep=rep1&type=pdf) (2000, pp. 54–60) discusses three question test formulations: one from Rauh (1993), one from Quirk (1985), and an adaptation of Quirk's, which according to Tseng comes closest to separating prototypically "lexical" ("Type A") from "functional" ("Type B") prepositions. The test is stated as follows (p. 57):
+
+> [functional]: (i) questions with _who_, _what_ possible, and  
+  (ii) all question forms must retain preposition
+> [lexical]: all other constructions
+
+It should be clear that our test for "integral" prepositions is very similar, but modifies condition (i) to ask about circumstantials rather than core participants (_who_/_what_). The essence, in our view, is in condition (ii): that questions must retain the preposition along with the verb. 
+
+Our resulting category of "integral" prepositions may not exactly match Tseng's "functional" prepositions, though it appears to be close. Some difficult examples:
+
+  - Tseng observes that his test fails for several cases, including _die of_ (_How did she die?_ is an acceptable question for _She died of pneumonia_; p. 59), which Tseng puts in the functional group. It is worth noting, though, that _die from_ would also be an acceptable paraphrase, so perhaps it is not as tied to the verb as our "integral" prepositions. We classify the similar combination _reek of_ as nonintegral.
+
+  - Tseng includes "prevent from" as an example of a functional preposition (_He tried desperately to prevent the film **from** being released_; p. 17); this, however, would fail the criteria for functional prepositions (?_What did he try...to prevent the film from?_; _What did he try to prevent?_) and our criterion for integral prepositions (_When did he try to prevent it?_). _From_ functions similarly in _save from_, which we also deem nonintegral, and in _keep from_, which we consider integral (#_When did he try to keep the film?_). Though the _from_ has a similar semantics with all three verbs, it takes on special importance (is more "integral") when used with _keep_, which would otherwise be confused with another sense.
+
+#### Apparent weaknesses of our test
+
+1. There are some combinations where the verb *optionally* selects for a particular preposition. The preposition does not modify the meaning, but there may be a register or dialect difference:
+  - _plan on_: I plan on eating late. (casual) ↔ I plan to eat late.
+  - _come in_ 'place, in a contest': My horse came (in) first in the race.
+  - _settle for_: I'll never settle (for anything less than I deserve). (Colloquial to omit the PP.)
+  - _deal with_: Sometimes you just have to deal (= make do with an unpleasant situation). We consider this a marginal slang usage, and keep _deal with_ in the integral category.
+
+Though we treat the prepositions in _plan on_, _come in_, and _settle for_ as nonintegral, they are presumably *collocated* (see next section).
+
+2. The circumstance test is problematic for stative verbs. E.g.: 
+  - _This product **made for** indoor use_ does not necessarily refer to a creation event; it can be construed as saying the product is _intended_ for indoor use. _Why/How was the product made?_ seems to alter the meaning of the verb.
+  - _This software is **running on** Windows_ is not about an the gradual execution of the software so much as it is saying that the software uses Windows as a platform. _How is the software running?_ obscures this.
+
 Collocated Prepositions
 -----------------------
 
