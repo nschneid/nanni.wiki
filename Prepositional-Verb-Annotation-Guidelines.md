@@ -124,7 +124,7 @@ Not integral (possibly collocated):
 Collocated Prepositions
 -----------------------
 
-Collocation criterion: If this verb has a particular core role filled with an overt argument, it must be marked with a particular preposition. ('look for', 'look at')"
+Collocation criterion: If this verb has a particular core role filled with an overt argument, it must be marked with a particular preposition. ('look for', 'look at')" (TODO: I think this is probably too vague. But it would be nice to have some criterion for what is collocated.)
 
 ### Co-participant _with_ alternations
 
