@@ -64,6 +64,7 @@ We deem the following to be integral:
   - take care of
   - talk down to
   - tend to
+    * TODO: care for sense? or have a tendency sense?
   - think of 'come up with'
   - turn to 'become'
 
@@ -138,6 +139,14 @@ Our resulting category of "integral" prepositions may not exactly match Tseng's 
   - Tseng observes that his test fails for several cases, including _die of_ (_How did she die?_ is an acceptable question for _She died of pneumonia_; p. 59), which Tseng puts in the functional group. It is worth noting, though, that _die from_ would also be an acceptable paraphrase, so perhaps it is not as tied to the verb as our "integral" prepositions. We classify the similar combination _reek of_ as nonintegral.
 
   - Tseng includes "prevent from" as an example of a functional preposition (_He tried desperately to prevent the film **from** being released_; p. 17); this, however, would fail the criteria for functional prepositions (?_What did he try...to prevent the film from?_; _What did he try to prevent?_) and our criterion for integral prepositions (_When did he try to prevent it?_). _From_ functions similarly in _save from_, which we also deem nonintegral, and in _keep from_, which we consider integral (#_When did he try to keep the film?_). Though the _from_ has a similar semantics with all three verbs, it takes on special importance (is more "integral") when used with _keep_, which would otherwise be confused with another sense.
+
+#### What does it mean to be "integral"?
+
+There are a few reasons that a preposition may be required to go with the verb such that we classify it as "integral":
+
+1. Without the preposition, the verb would be interpreted in a different sense. This is the case for a majority of verbs in our list, including frequent/basic verbs like _come_, _keep_, _know_, _think_, and _turn_. Also _get away_, which has a literal reading but is forced into a metaphorical reading by _with_.
+2. The verb syntactically requires the preposition (or some other preposition): intransitive _consist_, _refer_ (except for in linguistics jargon!).
+3. The preposition forces a different order of arguments. Tseng (p. 28) gives the example of _result in_, which we would include as integral because _An error might **result in** hackers accessing the system_ conveys that "the error" is the cause, while _When might an error result?_ suggests it is the effect (result _from_ something).
 
 #### Apparent weaknesses of our test
 
