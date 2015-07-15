@@ -5,7 +5,7 @@ Nathan Schneider
 Meredith Green  
 July 11, 2015
 
-When it comes to determining what qualifies as a multiword expression (MWE), verb+preposition combinations are notoriously difficult. We focus here on __prepositional verbs__ like _come across_.
+When it comes to determining what qualifies as a multiword expression (MWE), verb+preposition combinations are notoriously difficult. We focus here on __prepositional verbs__ like _come across_. (This document should be considered an addendum to the original [MWE Annotation Guidelines](../MWE-Annotation-Guidelines).)
 
 Prepositional verbs are limited to cases where syntactically, the preposition takes a complement (object). This EXCLUDES:
 
