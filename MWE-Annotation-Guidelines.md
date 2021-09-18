@@ -20,7 +20,7 @@ This even works when contiguous expression can fall within the gap:
 
 * Do n't give`_`  Jonathan`_`Q.`_`Arbuckle such `_`a`_`hard`_`time !
 
-On rare occasion it may be necessary to use multiple gappy expressions, in which case indexing notation is available: `a|1 b|2 c|1$3 d|2 e$3` implies two strong expressions—a_c and b_d—and one weak expression, a_c~e. An example: `put_ whole$1 _heart_in$1` (amounts to: put_heart_in~whole). Also: `make_a_ big$1 _to_do$1`
+On rare occasion it may be necessary to use multiple gappy expressions, in which case indexing notation is available: `a|1 b|2 c|1$3 d|2 e$3` implies two strong expressions—a_c and b_d—and one weak expression, a_c\~e. An example: `put_ whole$1 _heart_in$1` (amounts to: put_heart_in~whole). Also: `make_a_ big$1 _to_do$1`
 
 ## Tokenization, hyphenation, spelling, and morphology
 
@@ -64,12 +64,12 @@ We do not annotate foreign sentences, but foreign names within an English senten
 
 A **collocation** is a pairing between two or more words that is unexpectedly frequent, but not syntactically or semantically unusual.
 
-* eternally~grateful, can~not~wait, place~is~packed
-* what s.o. has~to~say [is willing to say, brings to the conversation; not obligation (compare: *I have to say good things to my boss to get promoted*)]
+* eternally\~grateful, can\~not\~wait, place\~is\~packed
+* what s.o. has\~to\~say [is willing to say, brings to the conversation; not obligation (compare: *I have to say good things to my boss to get promoted*)]
 
 A collocation may include components that are themselves MWEs:
 
-* after~all~was_said_and_done
+* after\~all\~was_said_and_done
 
 Drawing the line between free combination, collocation, and multiword is often difficult; annotators’ opinions will vary.
 
@@ -118,7 +118,7 @@ If one of the lexicalized parts is repeated due to coordination, attach the inst
 
 * DO join Dr., Mr., etc. and other titles to a **personal name**: `Dr._Lori_Levin`, `Henry_,_Prince_of_Wales`, `Captain_Jack_Sparrow`
 * DO join Ave., Rd., St., etc. in **street names**: Forbes_Ave.
-* DO join **city-state-region** expressions: Bellevue~,~WA or Bellevue~WA (include the comma if there is one). Likewise: Ohiopyle_State_Park~,~Pennsylvania; Miami_University~,~Miami~,~Ohio; Amsterdam~,~The_Netherlands
+* DO join **city-state-region** expressions: Bellevue\~,\~WA or Bellevue\~WA (include the comma if there is one). Likewise: Ohiopyle_State_Park\~,\~Pennsylvania; Miami_University\~,\~Miami\~,\~Ohio; Amsterdam\~,\~The_Netherlands
 * DON’T join normal **dates/times** together (but: Fourth_of_July for the holiday)
 * Symbols
     * DON’T join normal **%** sign
@@ -133,7 +133,7 @@ If one of the lexicalized parts is repeated due to coordination, attach the inst
 * DO join names of **foods/dishes** if (a) the expression is noncompositional in some way, or (b) there is well-established cultural knowledge about the dish. Use ~ if unsure. For example:
     * General_Tso_’s_chicken, macaroni_and_cheese, green_tea, red_velvet cake, ice_cream_sandwich, chicken_salad salad
     * triple_chocolate_chunk brownie [multiplier+chocolate, chocolate_chunk]
-    * pizza~roll, ham~and~cheese, cheese~and~crackers, spaghetti~with~meatballs
+    * pizza\~roll, ham\~and\~cheese, cheese\~and\~crackers, spaghetti\~with\~meatballs
     * grilled BBQ chicken, pumpkin spice latte, green pepper, turkey sandwich, eggplant parmesan, strawberry banana milkshake
 * DO join established varieties of **animals/natural kinds**: yellow_lab, desert_chameleon, Indian_elephant, furcifer_pardalias; BUT: brown dog
 * DO join **slogans**: Trust_The_Midas_Touch, Just_Do_It, etc.
@@ -189,7 +189,7 @@ Do not attach the modifier if it has an ordinary meaning, e.g. *go clear through
 
 ### complex adjective phrases
 
-* highly~recommended, highly~trained
+* highly\~recommended, highly\~trained
 * family~owned company
 
 ### complex nominals: A+N, N+N
@@ -461,7 +461,7 @@ Following [Calzolari et al. 2002], we distinguish “Type II” support verbs wh
 * pass~ an ~exam
 * keep~ a ~promise
 * answer~ a ~question
-* execute~ a ~program, evaluate~ a ~function
+* execute\~ a \~program, evaluate\~ a \~function
 
 Type II support verbs are lower priority for us than “core” support verbs.
 
@@ -495,7 +495,7 @@ Exceptions:
 * N_star
 * in_cash
 * possibly: get/have_done (hair, etc.)
-* highly~recommended, highly~trained
+* highly\~recommended, highly\~trained
 * city, state, etc. locations: _ => ~
 * waste_time, spend_time => ~
 
